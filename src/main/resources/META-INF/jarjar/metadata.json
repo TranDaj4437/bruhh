@@ -1,0 +1,16 @@
+{
+  "jars": [
+    {
+      "identifier": {
+        "group": "com.craftix",
+        "artifact": "hostile_humans"
+      },
+      "version": {
+        "range": "[1.0.0,)",
+        "artifactVersion": "1.0.0"
+      },
+      "path": "META-INF/jarjar/hostile_humans_1.20.1-1.4.13-lite.jar",
+      "isObfuscated": false
+    }
+  ]
+}

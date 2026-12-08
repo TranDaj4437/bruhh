@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hh_smart_ai:item/netherite_pvp_human_spawn_egg"
+  }
+}
